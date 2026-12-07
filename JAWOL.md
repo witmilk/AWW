@@ -1,4 +1,4 @@
-# Plan for "Jawol" (remove Disney+ and Rakuten TV)
+# Plan for "Jawol" (remove Disney+, Rakuten TV, Prime Video and TV Vlaanderen)
 
 When the user says **"Jawol"**, the user is at the PC. Claude does these steps.
 Claude asks the user before each change on the PC or the TV.

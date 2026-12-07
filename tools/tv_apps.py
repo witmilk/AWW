@@ -13,7 +13,7 @@ import shutil
 import subprocess
 import sys
 
-TARGETS = ["disney", "rakuten"]  # names to search for (lower case)
+TARGETS = ["disney", "rakuten", "prime", "amazon", "vlaanderen"]  # names to search for (lower case)
 
 # Tizen 2.4 TV commands. If one does not work, the script tries the next.
 LIST_CMDS = [["shell", "0", "vd_applist"], ["shell", "0", "applist"]]
